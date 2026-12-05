@@ -1218,6 +1218,20 @@
       @media(max-width:1199px){#sobre:has(.duo)::after{background:radial-gradient(ellipse 90% 45% at 50% 66%,rgba(12,38,31,.9),rgba(12,38,31,0) 75%)}}
       @media(max-width:1199px){.about.duo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:'a b' 't t';gap:20px 16px}.duo .me-wrap{max-width:none}.duo .me{max-width:none}.duo .flt{width:64px;height:64px;border-radius:18px}.duo .flt svg{width:30px;height:30px}.duo .f1,.duo .f4{left:-12px}.duo .f2,.duo .f3{right:-12px}.duo>.reveal{margin-top:12px}}
       @media(max-width:520px){.duo .me figcaption{left:8px;bottom:8px;padding:6px 10px;font-size:12px}.duo .me b{font-size:14px}.duo .flt{width:48px;height:48px;border-radius:14px}.duo .flt svg{width:24px;height:24px}}
+      /* Portfólio: computador + celular */
+      .pfg{gap:28px;padding:8px 4px 20px}
+      .pfg .pf{flex:0 0 min(86vw,700px);aspect-ratio:auto;border-radius:0;overflow:visible;background:none;margin:0;scroll-snap-align:start}
+      .pf .stage{position:relative;padding:0 11% 9% 0}
+      .pf .scr{border-radius:14px;overflow:hidden;background:#fff;border:1px solid rgba(9,29,24,.14);box-shadow:0 18px 40px rgba(9,29,24,.14)}
+      .pf .bar{display:flex;gap:6px;align-items:center;height:24px;padding:0 12px;background:#e4eae6}.pf .bar i{width:9px;height:9px;border-radius:50%;background:#b9c6bf}
+      .pf .scr img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+      .pf .ph{position:absolute;right:0;bottom:0;width:23%;border:6px solid #091D18;border-radius:24px;overflow:hidden;background:#091D18;box-shadow:0 18px 40px rgba(9,29,24,.28);aspect-ratio:9/16;box-sizing:content-box}
+      .pf .ph img{display:block;width:100%!important;height:100%!important;object-fit:cover;object-position:top}
+      .pf figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:6px}
+      .pf figcaption b{font:600 19px Poppins,sans-serif;color:#091D18}
+      .pf .tag{font-size:12px;font-weight:600;padding:4px 11px;border-radius:99px;background:rgba(18,107,80,.12);color:#126B50}
+      .pf .ds{flex-basis:100%;font-size:14px;color:#4b5e57}
+      @media(max-width:520px){.pf .ph{border-width:4px;border-radius:16px;width:25%}.pf .bar{height:18px}.pf .bar i{width:7px;height:7px}}
       .qm{display:none}
       @media(min-width:961px){.qb{z-index:1}.qm{display:block;position:absolute;z-index:0;pointer-events:none;width:clamp(96px,9vw,120px);aspect-ratio:205/252;background:url(img/marca-chama.webp) center/contain no-repeat;opacity:.16;transform:translateX(-50%)}.m1{left:calc(var(--gx) + 32px);top:calc(14% - 40px);transform:translateX(-50%) rotate(-22deg)}.m2{left:calc(var(--gx) + 32px);top:calc(74% + 74px);transform:translateX(-50%) rotate(24deg)}}
       @media(max-width:960px){#orcamento::before{left:auto;right:-50px;bottom:auto;top:20px;width:240px;opacity:.1}}
@@ -1406,7 +1420,7 @@
       <div class="wrap">
          <a class="logo" href="#inicio"><img src="img/logo-header.webp" width="640" height="165" alt="Centelha Digital"></a>
          <nav class="menu" aria-label="Principal"><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a
-               href="#planos">Planos</a><a href="#galeria">Galeria</a><a href="#duvidas">Dúvidas</a></nav>
+               href="#planos">Planos</a><a href="#galeria">Portfólio</a><a href="#duvidas">Dúvidas</a></nav>
          <a class="btn go" href="https://wa.me/5549988723042?text=Ol%C3%A1%2C%20Centelha%20Digital%21%20Vim%20do%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20para%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg>
                <use href="#wa" />
             </svg><span>Solicitar orçamento</span></a>
@@ -1644,29 +1658,16 @@
          <div class="wrap">
             <div class="svc-head">
                <div>
-                  <h2>Nossa identidade em ação</h2>
-                  <p class="lead" style="margin-top:14px">Artes criadas para a própria Centelha. Em breve, aqui também
-                     entram os projetos dos nossos clientes.</p>
+                  <h2>Portfólio</h2>
+                  <p class="lead" style="margin-top:14px">Alguns projetos que criamos. Veja como cada um fica no computador e no celular.</p>
                </div>
                <div class="gnav"><button type="button" class="btn ln" id="gp" aria-label="Anterior">‹</button><button
                      type="button" class="btn ln" id="gn" aria-label="Próxima">›</button></div>
             </div>
-            <div class="gal" id="gal" tabindex="0" aria-label="Galeria de artes">
-               <figure class="wide"><img src="img/g-servicos.jpg"
-                     alt="Arte com os quatro serviços da Centelha Digital: sites, landing pages, automação de WhatsApp e conteúdo"
-                     loading="lazy"></figure>
-               <figure class=""><img src="img/g-sites.jpg"
-                     alt="Arte de criação de sites profissionais com notebook e celular" loading="lazy"></figure>
-               <figure class=""><img src="img/g-lp.jpg"
-                     alt="Arte de criação de landing pages com mockup de notebook e celular" loading="lazy"></figure>
-               <figure class=""><img src="img/g-wa.jpg"
-                     alt="Arte de automação de WhatsApp com robô assistente e celular" loading="lazy"></figure>
-               <figure class=""><img src="img/g-conteudo.jpg"
-                     alt="Arte de criação de conteúdo digital com câmera e editor de vídeo" loading="lazy"></figure>
-               <figure class=""><img src="img/g-neon.jpg" alt="Colagem dos serviços digitais da Centelha em verde neon"
-                     loading="lazy"></figure>
-               <figure class="wide"><img src="img/g-capa.jpg" alt="Capa da Centelha Digital com a logo e os serviços"
-                     loading="lazy"></figure>
+            <div class="gal pfg" id="gal" tabindex="0" aria-label="Portfólio de projetos">
+               <figure class="pf"><div class="stage"><div class="scr"><span class="bar"><i></i><i></i><i></i></span><img src="img/pf-bonni-pc.webp" width="1200" height="750" alt="Bonni Planejados: página no computador" loading="lazy"></div><div class="ph"><img src="img/pf-bonni-mob.webp" width="405" height="720" alt="Bonni Planejados: página no celular" loading="lazy"></div></div><figcaption><b>Bonni Planejados</b><span class="tag">Site</span><span class="ds">Marcenaria de móveis planejados</span></figcaption></figure>
+               <figure class="pf"><div class="stage"><div class="scr"><span class="bar"><i></i><i></i><i></i></span><img src="img/pf-aura-pc.webp" width="1200" height="750" alt="Aura New Hair: página no computador" loading="lazy"></div><div class="ph"><img src="img/pf-aura-mob.webp" width="405" height="720" alt="Aura New Hair: página no celular" loading="lazy"></div></div><figcaption><b>Aura New Hair</b><span class="tag">Landing page</span><span class="ds">Suplemento capilar da Sevenday Natural</span></figcaption></figure>
+               <figure class="pf"><div class="stage"><div class="scr"><span class="bar"><i></i><i></i><i></i></span><img src="img/pf-centelha-pc.webp" width="1200" height="750" alt="Centelha Digital: página no computador" loading="lazy"></div><div class="ph"><img src="img/pf-centelha-mob.webp" width="405" height="720" alt="Centelha Digital: página no celular" loading="lazy"></div></div><figcaption><b>Centelha Digital</b><span class="tag">Landing page</span><span class="ds">A nossa própria página</span></figcaption></figure>
             </div>
          </div>
       </section>
@@ -1921,7 +1922,7 @@
          const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target) } }), { rootMargin: '0px 0px -8% 0px' });
          document.querySelectorAll('.reveal').forEach(el => io.observe(el));
          setTimeout(() => document.querySelectorAll('.reveal').forEach(el => el.classList.add('in')), 4000);
-         const gal = $('gal'); const step = d => gal.scrollBy({ left: d * Math.min(360, gal.clientWidth * .8), behavior: 'smooth' });
+         const gal = $('gal'); const step = d => { const c = gal.querySelector('figure'); gal.scrollBy({ left: d * (c ? c.offsetWidth + 28 : 360), behavior: 'smooth' }) };
          $('gp').addEventListener('click', () => step(-1)); $('gn').addEventListener('click', () => step(1));
          gal.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1) });
       const tt=document.getElementById('totop');const onS=()=>tt.classList.toggle('on',window.scrollY>600);window.addEventListener('scroll',onS,{passive:true});onS();
