@@ -23,10 +23,12 @@
    <meta property="og:locale" content="pt_BR">
    <meta name="theme-color" content="#091D18">
    <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Centelha Digital","description":"Agência digital: criação de sites, landing pages, automação de WhatsApp e conteúdo digital.","slogan":"Acendendo ideias e construindo futuros.","telephone":"+55-49-98872-3042","email":"centelhadigital01@gmail.com","url":"https://centelhadigital.com.br/","image":"https://centelhadigital.com.br/img/og-2.jpg","logo":"https://centelhadigital.com.br/img/logo-header.webp","sameAs":["https://www.instagram.com/centelha.digital/","https://www.facebook.com/centelha.digital/"],"contactPoint":{"@type":"ContactPoint","telephone":"+55-49-98872-3042","contactType":"sales","availableLanguage":"Portuguese"},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Criação de sites profissionais"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Criação de landing pages"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Automação de WhatsApp"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Criação de conteúdo e edição de vídeos"}}]}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Centelha Digital","description":"Agência digital: criação de sites, landing pages, automação de WhatsApp e conteúdo digital.","slogan":"Acendendo ideias e construindo futuros.","telephone":"+55-49-98872-3042","email":"centelhadigital01@gmail.com","taxID":"70.545.381/0001-70","url":"https://centelhadigital.com.br/","image":"https://centelhadigital.com.br/img/og-2.jpg","logo":"https://centelhadigital.com.br/img/logo-header.webp","sameAs":["https://www.instagram.com/centelha.digital/","https://www.facebook.com/centelha.digital/"],"contactPoint":{"@type":"ContactPoint","telephone":"+55-49-98872-3042","contactType":"sales","availableLanguage":"Portuguese"},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Criação de sites profissionais"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Criação de landing pages"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Automação de WhatsApp"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Criação de conteúdo e edição de vídeos"}}]}
 </script>
    <link rel="preconnect" href="https://fonts.googleapis.com">
    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="css/cookies.css">
+   <script src="js/cookies.js" defer></script>
    <style>
       /* VOICE informal e direto, como a bio: frases curtas, sempre puxando para o orçamento
    IDEA o horizonte de luz da marca: a centelha nasce no centro e ilumina o resto da página
@@ -874,7 +876,7 @@
 
       footer .wrap {
          display: grid;
-         grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));
+         grid-template-columns: minmax(0, 1.6fr) repeat(3, minmax(0, 1fr));
          gap: 28px
       }
 
@@ -1279,6 +1281,14 @@
             display: none
          }
 
+         footer .wrap {
+            grid-template-columns: repeat(2, minmax(0, 1fr))
+         }
+
+         footer .wrap>div:first-child {
+            grid-column: 1/-1
+         }
+
          header .btn {
             margin-left: auto
          }
@@ -1329,6 +1339,10 @@
 
          footer .wrap {
             grid-template-columns: minmax(0, 1fr)
+         }
+
+         footer {
+            padding-bottom: 96px
          }
       }
 
@@ -1871,8 +1885,17 @@
                <li><a href="https://www.facebook.com/centelha.digital/">Facebook</a></li>
             </ul>
          </div>
+         <div>
+            <h4>Legal</h4>
+            <ul>
+               <li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
+               <li><a href="termos-de-uso.html">Termos de Uso</a></li>
+               <li><a href="politica-de-cookies.html">Política de Cookies</a></li>
+               <li><a href="#" data-cookie-prefs>Preferências de cookies</a></li>
+            </ul>
+         </div>
       </div>
-      <div class="copy"><span>© 2026 Centelha Digital</span><span>Acendendo ideias e construindo futuros.</span></div>
+      <div class="copy"><span>© 2026 Centelha Digital · CNPJ 70.545.381/0001-70</span><span>Acendendo ideias e construindo futuros.</span></div>
    </footer>
 
    <a class="totop" id="totop" href="#inicio" aria-label="Voltar ao topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
